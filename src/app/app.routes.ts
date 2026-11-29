@@ -11,5 +11,6 @@ export const routes: Routes = [
     { path: 'login',component: Login },
     {path: 'signUp', component: Register },
     {path: 'avatar', component: ChildAvatar },
+    {path: 'MainPage', component: MainPage },
 
 ];
