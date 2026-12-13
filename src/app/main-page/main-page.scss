@@ -1,11 +1,31 @@
-* {
-  box-sizing: border-box;
-  margin: 0;
-}
-
-
 :host {
   display: block;
-  width: 100%;
+  min-height: 100vh;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  min-height: 100vh;
+}
+
+app-dashboard {
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 180px;
   height: 100vh;
+
+  background: #f7f7ff;
+}
+
+.main-content {
+  grid-column: 2;
+
+  display: grid;
+  grid-template-rows: auto 1fr;
+
+  min-width: 0;
+  background-color: aqua;
 }
