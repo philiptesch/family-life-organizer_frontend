@@ -24,4 +24,15 @@ app-dashboard {
   display: grid;
   grid-template-rows: auto 1fr;
   background-color: aqua;
+  background: linear-gradient(340deg, rgba(34, 128, 195, 1) 0%, rgb(234 234 234) 100%);
+}
+
+app-parent-main-page {
+  display: none;
+}
+
+app-child-main-page {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  padding: 20px 20px;
 }
